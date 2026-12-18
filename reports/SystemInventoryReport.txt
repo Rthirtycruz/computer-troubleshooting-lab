@@ -1,0 +1,32 @@
+﻿COMPUTER SYSTEM INVENTORY
+Generated: 12/17/2026 18:11:23
+===================================
+
+OPERATING SYSTEM
+OS: Microsoft Windows 11 Pro
+Version: 10.0.26300
+Build: 26300
+
+COMPUTER HARDWARE
+Manufacturer: MicroElectronics
+Model: G515
+Processor: AMD Ryzen 5 5600X3D 6-Core Processor           
+RAM: 32 GB
+
+PHYSICAL DISKS
+Disk: PCIe SSD
+Capacity: 931.51 GB
+Disk: PCIe SSD
+Capacity: 931.51 GB
+
+STORAGE VOLUMES
+Drive: S
+File System: NTFS
+Capacity: 931.5 GB
+Free Space: 226.67 GB
+
+Drive: C
+File System: NTFS
+Capacity: 929.94 GB
+Free Space: 290.24 GB
+
